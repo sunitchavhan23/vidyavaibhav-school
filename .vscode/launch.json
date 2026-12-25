@@ -1,0 +1,1 @@
+{"version":"0.2.0","configurations":[{"name":"School • Local","type":"node","request":"launch","program":"${workspaceFolder}/server.js","console":"integratedTerminal"},{"name":"School • Supabase","type":"node","request":"launch","program":"${workspaceFolder}/server.js","runtimeArgs":["--env-file-if-exists=.env.local"],"args":["--cloud"],"console":"integratedTerminal"}]}

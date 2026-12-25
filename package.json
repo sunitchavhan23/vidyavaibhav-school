@@ -1,0 +1,1 @@
+{"name":"school-office","private":true,"type":"module","scripts":{"dev":"node server.js","start":"node server.js","cloud":"node --env-file-if-exists=.env.local server.js --cloud","test":"node tests.js && node render-test.js && node cloud-test.js && node excel-test.js"}}
